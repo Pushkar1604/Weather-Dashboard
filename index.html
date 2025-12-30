@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Weather Dashboard</h1>
+    <form id="searchForm" class="search">
+      <input id="cityInput" placeholder="Enter city (e.g. London)" required />
+      <button>Search</button>
+    </form>
+
+    <section id="result" class="card hidden" aria-live="polite">
+      <h2 id="loc"></h2>
+      <div class="row">
+        <div class="col weather-main">
+          <div id="desc" class="muted"></div>
+          <div id="temp" class="big"></div>
+          <div id="feels" class="muted small"></div>
+        </div>
+        <div class="col weather-details">
+          <ul>
+            <li>Humidity: <span id="humidity"></span>%</li>
+            <li>Wind: <span id="wind"></span> m/s</li>
+            <li>Pressure: <span id="pressure"></span> hPa</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div id="error" class="error hidden"></div>
+  </main>
+
+  <script src="js/config.js"></script>  <!-- put API key here for demo -->
+  <script src="js/weather.js"></script>
+</body>
+</html>
